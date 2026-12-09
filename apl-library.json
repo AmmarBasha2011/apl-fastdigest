@@ -1,20 +1,20 @@
 {
-  "name": "fastdigest",
-  "package": "fastdigest",
-  "version": "1.0.0",
-  "title": "مكتبة fastdigest — مكتبة fastdigest للغة APL للغة APL",
-  "description": "مكتبة fastdigest للغة APL. كلمات عربية للغة APL تلف حزمة fastdigest.",
-  "entry": "fastdigest_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "fastdigest"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "fastdigest"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-fastdigest"
+ "name": "fastdigest",
+ "package": "fastdigest",
+ "version": "1.0.0",
+ "title": "مكتبة fastdigest للغة APL",
+ "description": "مكتبة fastdigest للغة APL. كلمات عربية للغة APL تلف حزمة fastdigest.",
+ "entry": "fastdigest_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "fastdigest"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "fastdigest"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-fastdigest"
 }
