@@ -3,7 +3,7 @@
  "package": "fastdigest",
  "version": "1.0.0",
  "title": "مكتبة fastdigest للغة APL",
- "description": "مكتبة fastdigest للغة APL. كلمات عربية للغة APL تلف حزمة fastdigest.",
+ "description": "إحصاءات متدفّقة سريعة بـ t-digest بأسماء عربية: أصغر القيم وأكبرها.",
  "entry": "fastdigest_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
